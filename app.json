@@ -1,0 +1,16 @@
+{
+  "expo": {
+    "name": "PGS Music Club",
+    "slug": "Pgs-music-club",
+    "version": "1.0.0",
+    "platforms": ["ios","android","web"],
+    "icon": "./assets/icon.png",
+    "splash": {
+      "image": "./assets/splash.png",
+      "resizeMode": "contain",
+      "backgroundColor": "#1E3A8A"
+    },
+    "updates": {"fallbackToCacheTimeout":0},
+    "assetBundlePatterns": ["**/*"]
+  }
+}
